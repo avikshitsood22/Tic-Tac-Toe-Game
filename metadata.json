@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe Arena",
+  "description": "A modern Tic Tac Toe gaming web app featuring Player vs Player, three-tier AI with Minimax algorithm, live scoreboard, match statistics, sound effects, and dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
